@@ -1,0 +1,1 @@
+export * as works_img from "./works.png"

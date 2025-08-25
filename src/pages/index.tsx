@@ -1,5 +1,21 @@
 import Image from "next/image";
 import { Geist, Geist_Mono } from "next/font/google";
+import Head from "next/head";
+import { Navbar } from "@/components/shared/navbar";
+import { cn } from "@/lib/utils";
+import { Footer } from "@/components/shared/footer";
+import { ArrowBigDown, ArrowBigRight, ArrowBigRightDash, ArrowDownRightIcon, ArrowRightIcon, ClockArrowUp, ImageDown, PointerIcon } from "lucide-react";
+import Seo from "@/components/shared/seo";
+import { Button } from "@/components/ui/button";
+import { Loader } from "@/components/my-ui/loader";
+import { title } from "process";
+import { div } from "framer-motion/client";
+import { Works } from "@/components/my-ui/worksCard";
+import { works } from "@/lib/works";
+import { motion } from "motion/react"
+import { useEffect, useState } from "react";
+import ContactPage from "./contact";
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -11,105 +27,103 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+
+const stacks = [
+  "Typescript", "ReactJS", "NextJS", "Tailwindcss", "Javascript", "Postman", "git",
+]
+
+
 export default function Home() {
+
+  const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setIsLoading(false);
+    }, 2000);
+
+    return () => clearTimeout(timer);
+  }, []);
+
+
+  // if (isLoading) {
+  //   return <Loader />
+  // }
+
   return (
-    <div
-      className={`${geistSans.className} ${geistMono.className} font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20`}
-    >
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/pages/index.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div className={cn("w-full bg-background text-foreground flex flex-col min-h-screen", geistSans.className)}>
+      <Seo />
+      <Navbar />
+      <motion.div className="flex flex-1 bg-background flex-col gap-[100px]">
+        <motion.div
+
+          className="max-w-[1200px] mx-auto flex flex-col lg:flex-row items-center  lg:h-[800px]">
+          <div className="flex flex-col text-center lg:text-left gap-5 w-full">
+            <motion.h1
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{duration:0.8, delay: 0.5}}
+              className={cn("font-bold text-3xl lg:text-8xl max-sm:mt-6 text-primary hover:cursor-pointer transition-all", geistSans.className)}>Front-end Developer</motion.h1>
+            <p className="text-xl">
+              I love to code beautiful, solid front-end applications with great User Experience.
+            </p>
+          </div>
+          <Image
+            src={"/images/dev-img.png"} alt={""}
+            width={300}
+            height={200} />
+        </motion.div>
+
+
+        {/* ABOUT SECTION */}
+        <div className="max-w-[1200px] items-center w-full flex mx-auto">
+          <div className="flex flex-col gap-5 lg:flex-row mx-auto items-center justify-between w-full">
+            <div className="text-foreground flex flex-col-reverse lg:flex-row items-center lg:gap-10 pb-5 lg:w-[45%] border-b">
+              <ArrowBigRight className="hidden lg:flex" /> <ArrowBigDown className="flex lg:hidden" /><p className="text-center mx-auto">about me</p>
+            </div>
+            <div className="flex w-full px-4 lg:w-[500px] flex-col-reverse lg:flex-col gap-10 border-primary">
+              <Image
+                src={"/images/about-image.jpg"}
+                alt={""}
+                width={500}
+                height={200}
+                className="border border-white" />
+              <div className="flex flex-col gap-10">
+                <h3 className="text-primary font-bold text-2xl">Omololu Babafemi</h3>
+                <p className="">
+                  I'm a software engineer specializing in building web applications. I'm eager to learn and grow in a collaborative environment. Passionate about building clean, user-friendly applications and committed to expanding technical skills through hands-on projects and continuous learning.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+
+        {/* STACKS SECTION */}
+        <div className="w-full lg:max-w-[1200px] px-5 items-center py-5 lg:py-[200px] mx-auto">
+          <div className="mx-auto w-fit flex items-center flex-wrap gap-5">
+            {stacks.map((stacks, index) => (
+              <Button key={index} variant={"elevated"}>
+                {stacks}
+              </Button>
+            ))}
+          </div>
+        </div>
+
+        <Image src={"./images/Agency.png"} alt={""}/>
+
+        <div className="w-full lg:max-w-[1200px] px-5 items-center py-5 mx-auto">
+          <div className="flex gap-10 ">
+            {works.map((works, index) => (
+              <Works link={works.link} key={index} title={works.title} description={works.Description} image={works.image} />
+            ))}
+          </div>
+        </div>
+
+
+      </motion.div>
+      <ContactPage/>
+      <Footer />
     </div>
+
   );
 }
