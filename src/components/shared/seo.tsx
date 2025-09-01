@@ -19,7 +19,7 @@ export default function Seo({ title }: SeoProps) {
           .trim();
 
   // Final page title
-  const pageTitle = title ? `${title} | Omololu Babafemi` : `${routeTitle} | Omololu Babafemi`;
+  const pageTitle = title ? `${title}  Omololu Babafemi` : `${routeTitle} Omololu Babafemi`;
 
   return (
     <Head>

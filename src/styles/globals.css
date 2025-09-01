@@ -4,14 +4,14 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: #FCF7F8;
-  --foreground: #0E1116;
+  --background: #0a0a0a;
+  --foreground: #d0d0d0;
   --radius: 0.625rem;
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: #4A7C59;
+  --primary: #d0d0d0;
   --primary-light: #ed7a4d;
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.97 0 0);
@@ -37,7 +37,7 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
-  --bghero: ('')
+  --bghero: ("");
 }
 
 @theme inline {
@@ -80,22 +80,22 @@
   --radius-xl: calc(var(--radius) + 4px);
 }
 
-@media  {
+@media {
   :root {
-    --background: #FCF7F8;
-    --foreground: #0E1116;
+    --background: #0a0a0a;
+    --foreground: #d1d1d1;
   }
 }
 
 body {
   background: var(--foreground);
-  color: var(--background  );
+  color: var(--background);
   font-family: Arial, Helvetica, sans-serif;
 }
 
 .dark {
   --background: oklch(0.145 0 0);
-  --foreground: #0E1116;
+  --foreground: #0e1116;
   --card: oklch(0.205 0 0);
   --card-foreground: oklch(0.985 0 0);
   --popover: oklch(0.205 0 0);
@@ -140,4 +140,3 @@ body {
 .bg-hero {
   @apply bg-[url('/images/background.jpg')] bg-cover bg-center;
 }
-
