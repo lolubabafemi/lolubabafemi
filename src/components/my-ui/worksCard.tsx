@@ -1,6 +1,5 @@
-import { link } from "fs"
 import Link from "next/link";
-import Image, { StaticImageData } from "next/image";
+import Image from "next/image";
 import { works_img } from "../../../public/images";
 
 interface WorksProps {

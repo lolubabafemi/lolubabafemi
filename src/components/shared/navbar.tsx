@@ -1,11 +1,8 @@
-import { Bruno_Ace } from "next/font/google";
 
 import {
   Sheet,
   SheetContent,
-  SheetDescription,
   SheetHeader,
-  SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet"
 
@@ -14,10 +11,6 @@ import { Button } from "../ui/button";
 import { MenuIcon } from "lucide-react";
 
 export const Navbar = () => {
-
-  interface navProps {
-    title: string;
-  }
 
 
   const SSnavButons = [

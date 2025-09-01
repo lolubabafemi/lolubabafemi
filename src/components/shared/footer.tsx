@@ -1,4 +1,5 @@
 import { motion } from "motion/react"
+import Image from "next/image"
 import Link from "next/link"
 
 export const Footer = () => {
@@ -27,7 +28,7 @@ export const Footer = () => {
           {footerlinks.map((links, index) => (
             <div key={index}>
               <Link  href={links.link} className="flex flex-col gap-3 border-b-transparent border-b  pb-4 hover:border-b-8 transition-all">
-                <img src={links.image} className="items-center justify-between h-6 hover:" />
+                <Image alt="" src={links.image} className="items-center justify-between h-6 hover:" />
               </Link>
             </div>
 

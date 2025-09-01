@@ -1,21 +1,17 @@
 import Image from "next/image";
 import { Geist, Geist_Mono,} from "next/font/google";
-import Head from "next/head";
 import { Navbar } from "@/components/shared/navbar";
 import { cn } from "@/lib/utils";
 import { Footer } from "@/components/shared/footer";
-import { ArrowBigDown, ArrowBigRight, ArrowBigRightDash, ArrowDownRightIcon, ArrowRightIcon, ClockArrowUp, ImageDown, PointerIcon } from "lucide-react";
+import { ArrowBigDown, ArrowBigRight,} from "lucide-react";
 import Seo from "@/components/shared/seo";
 import { Button } from "@/components/ui/button";
-import { title } from "process";
-import { div } from "framer-motion/client";
 import { Works } from "@/components/my-ui/worksCard";
 import { works } from "@/lib/works";
 import { motion } from "motion/react"
-import { useEffect, useState } from "react";
 import { ContactPage } from "@/components/shared/contact";
 import { TitleCard } from "@/components/my-ui/title";
-import { once } from "events";
+
 
 
 const geistSans = Geist({
@@ -98,7 +94,7 @@ export default function Home() {
                   whileInView={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.8, delay: 0.9 }}
                   className="max-sm:text-justify">
-                  I'm a software engineer specializing in building web applications. I'm eager to learn and grow in a collaborative environment. Passionate about building clean, user-friendly applications and committed to expanding technical skills through hands-on projects and continuous learning.
+                  I&apos;m a software engineer specializing in building web applications. I&apos;m eager to learn and grow in a collaborative environment. Passionate about building clean, user-friendly applications and committed to expanding technical skills through hands-on projects and continuous learning.
                 </motion.p>
               </motion.div>
             </div>
