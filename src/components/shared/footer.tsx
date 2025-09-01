@@ -25,8 +25,8 @@ export const Footer = () => {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="flex items-center w-fit mx-auto text-center gap-8 h-8">
           {footerlinks.map((links, index) => (
-            <div>
-              <Link key={index} href={links.link} className="flex flex-col gap-3 border-b-transparent border-b  pb-4 hover:border-b-8 transition-all">
+            <div key={index}>
+              <Link  href={links.link} className="flex flex-col gap-3 border-b-transparent border-b  pb-4 hover:border-b-8 transition-all">
                 <img src={links.image} className="items-center justify-between h-6 hover:" />
               </Link>
             </div>
