@@ -91,7 +91,7 @@ export const ContactPage = () => {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="flex items-center justify-center w-fit mx-auto border border-opacity-0 rounded-lg transition-all duration-500 ease-in-out px-4 py-2  text-white font-medium shadow  hover:bg-[#1a1a1a] hover:text-primary hover:border hover:border-primary hover:scale-110 hover:cursor-pointer"
+                  className="flex items-center justify-center w-fit mx-auto border border-gray-600 rounded-lg transition-all duration-500 ease-in-out px-4 py-2  text-white font-medium shadow  hover:bg-[#1a1a1a] hover:text-primary hover:border hover:border-primary hover:scale-110 hover:cursor-pointer"
                 >
                   {isSubmitting ? "Sending..." : "Send Message"}
                 </button>

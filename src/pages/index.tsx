@@ -68,7 +68,7 @@ export default function Home() {
               initial={{ opacity: 0, x: -30 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, delay: 0.5 }}
-              className="text-primary font-black flex flex-col-reverse lg:flex-row items-center lg:gap-10 pb-5 lg:w-[45%] border-b">
+              className="text-primary font-black flex flex-col-reverse lg:flex-row items-center lg:gap-10 pb-5 lg:w-[45%] border-b border-b-gray-600">
               <ArrowBigRight className="hidden lg:flex" /> <ArrowBigDown className="flex lg:hidden" /><p className="text-center mx-auto">about me</p>
             </motion.div>
             <div className="flex w-full px-4 lg:w-[500px] flex-col-reverse lg:flex-col gap-5 border-primary">
@@ -81,7 +81,7 @@ export default function Home() {
                   alt={""}
                   width={500}
                   height={200}
-                  className="border border-white" />
+                  className="border border-gray-600" />
               </motion.div>
               <motion.div className="flex  flex-col gap-5">
                 <motion.h3
