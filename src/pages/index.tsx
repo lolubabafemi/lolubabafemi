@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Geist, Geist_Mono, VT323 } from "next/font/google";
+import { Geist, Geist_Mono,} from "next/font/google";
 import Head from "next/head";
 import { Navbar } from "@/components/shared/navbar";
 import { cn } from "@/lib/utils";
@@ -7,7 +7,6 @@ import { Footer } from "@/components/shared/footer";
 import { ArrowBigDown, ArrowBigRight, ArrowBigRightDash, ArrowDownRightIcon, ArrowRightIcon, ClockArrowUp, ImageDown, PointerIcon } from "lucide-react";
 import Seo from "@/components/shared/seo";
 import { Button } from "@/components/ui/button";
-import { Loader } from "@/components/my-ui/loader";
 import { title } from "process";
 import { div } from "framer-motion/client";
 import { Works } from "@/components/my-ui/worksCard";
@@ -38,20 +37,7 @@ const stacks = [
 
 export default function Home() {
 
-  const [isLoading, setIsLoading] = useState(true);
 
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setIsLoading(false);
-    }, 2000);
-
-    return () => clearTimeout(timer);
-  }, []);
-
-
-  // if (isLoading) {
-  //   return <Loader />
-  // }
 
   return (
     <div className={cn("w-full bg-background text-foreground flex flex-col min-h-screen overflow-x-hidden", geistSans.className)}>
