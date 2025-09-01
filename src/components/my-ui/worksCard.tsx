@@ -13,7 +13,7 @@ export const Works = ({ title, description, link, image }: WorksProps) => {
   return (
     <Link href={link} target="_blank" className=" ">
       <div className="relative h-[300px] w-[300px] rounded-2xl flex flex-col  bg-transparent hover:bg-[#1a1a1a] transition-all duration-500 ease-in-out border-gray-600 border pb-4">
-        <div className="max-sm:hidden flex relative h-1/2 overflow-clip ">
+        <div className="relative h-1/2 overflow-clip ">
           <Image
             src={image || works_img} // ✅ fallback
             height={500}
