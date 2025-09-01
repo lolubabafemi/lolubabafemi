@@ -7,7 +7,7 @@ import { TitleCard } from "../my-ui/title";
 const ContactSchema = Yup.object().shape({
   name: Yup.string().required("Name is required"),
   email: Yup.string().email("Invalid email").required("Email is required"),
-  message: Yup.string().min(10, "Message must be at least 10 characters").required("Message is required"),
+  message: Yup.string().min(1, "").required("Message is required"),
 });
 
 export const ContactPage = () => {
