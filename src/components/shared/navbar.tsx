@@ -37,7 +37,7 @@ export const Navbar = () => {
         <nav className="flex">
           <Link
             href={"/"}>
-            <div className="flex text-primary text-2xl font-bold hover:cursor-pointer">
+            <div className="flex hover:text-primary text-[#7e7e7e] text-2xl font-bold hover:cursor-pointer">
               <h1 className="hidden lg:flex">OMOLOLU BABAFEMI</h1>
               <h1 className="flex lg:hidden">OB</h1>
             </div>
