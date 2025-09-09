@@ -63,7 +63,7 @@ export const ContactPage = () => {
                     <Field
                       name="email"
                       type="email"
-                      className="mt-1 text-4xl pb-3 border-b border-b-gray-600 outline-none w-full  h-[40px]  focus:border-b-primary   sm:text-sm"
+                      className="mt-1 text-4xl pb-3 border-b border-b-gray-600 outline-none w-full  h-[40px]  focus:border-b-primary focus:bg-transparent   sm:text-sm"
                     />
                     <ErrorMessage
                       name="email"

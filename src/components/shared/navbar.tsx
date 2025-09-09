@@ -32,19 +32,19 @@ export const Navbar = () => {
   ]
 
   return (
-    <main className="sticky top-0 backdrop-blur-xl py-6 px-8 w-full flex items-center">
-      <div className="mx-auto w-full max-w-[1200px] flex justify-between items-center">
-        <nav className="flex">
+    <main className="sticky top-0 z-20 backdrop-blur-xl py-6 px-8 w-full flex items-center">
+      <div className="mx-auto w-full max-w-[1200px] flex justify-center items-center">
+        <nav className="flex items-center justify-center">
           <Link
             href={"/"}>
-            <div className="flex hover:text-primary text-[#7e7e7e] text-2xl font-bold hover:cursor-pointer">
+            <div className="flex text-primary text-2xl font-bold hover:cursor-pointer">
               <h1 className="hidden lg:flex">OMOLOLU BABAFEMI</h1>
               <h1 className="flex lg:hidden">OB</h1>
             </div>
           </Link>
         </nav>
 
-        <div className=" hidden  gap-8">
+        <div className="hidden  gap-8">
           {navButon.map((buttons, index) => (
             <div key={index}>
               <Link href={buttons.link}>
@@ -56,7 +56,7 @@ export const Navbar = () => {
           ))}
         </div>
 
-        <div className="flex ">
+        <div className="hidden ">
           <Sheet>
             <SheetTrigger><MenuIcon className="text-primary" /></SheetTrigger>
             <SheetContent className="bg-white h-fit px-10 text-primary rounded pb-[100px]">
