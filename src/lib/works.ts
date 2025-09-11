@@ -14,11 +14,11 @@ export const works = [
     image: "/images/Agency.png",
   },
   {
-    title: "Agency",
+    title: "Personal Portfolio",
     Description:
-      "A single Page Web Appliaction built using javascript and tailwind.",
-    link: "https://agency-eight-wheat.vercel.app/",
-    image: "/images/Agency.png",
+      "My Personal Porfolion You're currently viewing.",
+    link: "https://lolubabafemi.vercel.app/",
+    image: "/images/PortfolioPic.png",
   },
   {
     title: "Agency",
