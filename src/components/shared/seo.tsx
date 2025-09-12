@@ -24,11 +24,11 @@ export default function Seo({ title }: SeoProps) {
   return (
     <Head>
       <title>{pageTitle}</title>
-      <meta name="description" content={`${routeTitle} page of My Website`} />
+      <meta name="description" content={`${routeTitle} Portfolio for Omololu Babafemi `} />
       <meta property="og:title" content={pageTitle} />
-      <meta property="og:description" content={`${routeTitle} page of My Website`} />
+      <meta property="og:description" content={`${routeTitle} Portfolio for Omololu Babafemi`} />
       <meta property="og:type" content="website" />
-      <meta property="og:url" content={`https://mywebsite.com${router.asPath}`} />
+      <meta property="og:url" content={`https://lolubabafemi.vercel.app/${router.asPath}`} />
     </Head>
   );
 }
