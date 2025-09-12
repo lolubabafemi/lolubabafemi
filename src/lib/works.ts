@@ -7,16 +7,8 @@ export const works = [
     image: "/images/age-calculator.png",
   },
   {
-    title: "Agency",
-    Description:
-      "A single Page Web Appliaction built using javascript and tailwind.",
-    link: "https://agency-eight-wheat.vercel.app/",
-    image: "/images/Agency.png",
-  },
-  {
     title: "Personal Portfolio",
-    Description:
-      "My Personal Porfolion You're currently viewing.",
+    Description: "My Personal Porfolion You're currently viewing.",
     link: "https://lolubabafemi.vercel.app/",
     image: "/images/PortfolioPic.png",
   },
@@ -26,6 +18,13 @@ export const works = [
       "A single Page Web Appliaction built using javascript and tailwind.",
     link: "https://agency-eight-wheat.vercel.app/",
     image: "/images/Agency.png",
+  },
+  {
+    title: "Agency",
+    Description:
+      "A single Page Web Appliaction built using javascript and tailwind.",
+    link: "https://random-quotes-2ip2.vercel.app/",
+    image: "/images/randomQuotes.png",
   },
   {
     title: "Agency",
