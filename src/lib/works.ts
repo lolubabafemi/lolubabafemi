@@ -10,7 +10,7 @@ export const works = [
     title: "Personal Portfolio",
     Description: "My Personal Porfolion You're currently viewing.",
     link: "https://lolubabafemi.vercel.app/",
-    image: "/images/PortfolioPic.png",
+    image: "/images/portfolioPic.png",
   },
   {
     title: "Agency",
@@ -20,18 +20,18 @@ export const works = [
     image: "/images/Agency.png",
   },
   {
-    title: "Agency",
+    title: "Random Quotes",
     Description:
-      "A single Page Web Appliaction built using javascript and tailwind.",
+      "A simple website that fetches random quotes from an API and shows them instantly with one click.",
     link: "https://random-quotes-2ip2.vercel.app/",
     image: "/images/randomQuotes.png",
   },
   {
-    title: "Agency",
+    title: "Jenesis Freshening",
     Description:
-      "A single Page Web Appliaction built using javascript and tailwind.",
-    link: "https://agency-eight-wheat.vercel.app/",
-    image: "/images/Agency.png",
+      "Jenesis Freshening provides reliable and eco-friendly cleaning services for homes, offices, hospitals, and malls.",
+    link: "https://jenesisfreshening.vercel.app/",
+    image: "/images/jenesisFreshening.png",
   },
   {
     title: "Agency",
