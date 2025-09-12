@@ -21,7 +21,7 @@ export const Works = ({ title, description, link, image }: WorksProps) => {
             alt={title}
             className="w-full overflow-clip rounded-2xl"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-tranaparent to-white"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-tranaparent to-white/30"></div>
         </div>
 
 
