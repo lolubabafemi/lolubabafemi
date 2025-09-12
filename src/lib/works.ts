@@ -10,7 +10,7 @@ export const works = [
     title: "Personal Portfolio",
     Description: "My Personal Porfolio you're currently viewing.",
     link: "https://lolubabafemi.vercel.app/",
-    image: "/images/portfolioPic.png",
+    image: "/portfolioPic.png",
   },
   {
     title: "Agency",
