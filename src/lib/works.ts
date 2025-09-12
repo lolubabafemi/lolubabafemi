@@ -8,14 +8,14 @@ export const works = [
   },
   {
     title: "Personal Portfolio",
-    Description: "My Personal Porfolion You're currently viewing.",
+    Description: "My Personal Porfolio you're currently viewing.",
     link: "https://lolubabafemi.vercel.app/",
     image: "/images/portfolioPic.png",
   },
   {
     title: "Agency",
     Description:
-      "A single Page Web Appliaction built using javascript and tailwind.",
+      "A single Page Web Application built using javascript and tailwind.",
     link: "https://agency-eight-wheat.vercel.app/",
     image: "/images/Agency.png",
   },
@@ -36,7 +36,7 @@ export const works = [
   {
     title: "Agency",
     Description:
-      "A single Page Web Appliaction built using javascript and tailwind.",
+      "A single Page Web Application built using javascript and tailwind.",
     link: "https://agency-eight-wheat.vercel.app/",
     image: "/images/Agency.png",
   },
