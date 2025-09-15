@@ -8,7 +8,7 @@ export const works = [
   {
     title: "Datarango*",
     Description:
-      "A single Page Web Application built using javascript and tailwind.",
+      "An AI and Machine Learning Platform",
     link: "https://datarango.com/",
     image: "/images/datarango.png",
   },
