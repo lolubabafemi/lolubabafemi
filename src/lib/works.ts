@@ -1,10 +1,16 @@
 export const works = [
   {
-    title: "Classore",
-    Description:
-      "An E-learning Platform",
+    title: "Classore*",
+    Description: "An E-learning Platform",
     link: "https://classore.com/",
     image: "/images/classore.png",
+  },
+  {
+    title: "Datarango*",
+    Description:
+      "A single Page Web Application built using javascript and tailwind.",
+    link: "https://datarango.com/",
+    image: "/images/datarango.png",
   },
   {
     title: "Personal Portfolio",
@@ -32,12 +38,5 @@ export const works = [
       "Jenesis Freshening provides reliable and eco-friendly cleaning services for homes, offices, hospitals, and malls.",
     link: "https://jenesisfreshening.vercel.app/",
     image: "/images/jenesisFreshening.png",
-  },
-  {
-    title: "Agency",
-    Description:
-      "A single Page Web Application built using javascript and tailwind.",
-    link: "https://agency-eight-wheat.vercel.app/",
-    image: "/images/Agency.png",
   },
 ];
