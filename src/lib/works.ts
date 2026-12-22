@@ -1,12 +1,12 @@
 export const works = [
   {
     title: "Kalos Children Hospital",
-    Description: "Paediatric hospital website offering 24/7 emergency care, general paediatrics, vaccinations, diagnostics, and child development & nutrition services in Osogbo, Osun State, with online appointment booking.",
+    Description: "Paediatric hospital website offering 24/7 emergency care, general paediatrics, vaccinations, diagnostics, and child development & nutrition services with online booking.",
     link: "https://kaloschildrenhospital.com/",
     image: "/images/kalos.png",
   },
   {
-    title: "Terraodore",
+    title: "Terradore",
     Description: "Spatial solutions company site offering LiDAR scan processing into accurate maps, terrain models, and geospatial data for engineers, surveyors, and clients.",
     link: "https://www.terradore.com.ng/",
     image: "/images/terradore.png",
