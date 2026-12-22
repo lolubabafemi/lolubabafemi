@@ -7,7 +7,7 @@ export const Footer = () => {
 
   const footerlinks = [
     {
-      title: "Github", link: "https://github.com/", image: "https://cdn.simpleicons.org/github/d1d1d1"
+      title: "Github", link: "https://github.com/lolubabafemi", image: "https://cdn.simpleicons.org/github/d1d1d1"
     },
     {
       title: "Mail", link: "mailto:od.babafemi@gmail.com", image: "https://cdn.simpleicons.org/gmail/d1d1d1"
