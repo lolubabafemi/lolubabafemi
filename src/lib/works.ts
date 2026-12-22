@@ -1,9 +1,15 @@
 export const works = [
   {
     title: "Kalos Children Hospital",
-    Description: "A Hospital Website with booking system",
+    Description: "A Hospital Website with a booking system",
     link: "https://kaloschildrenhospital.com/",
     image: "/images/kalos.png",
+  },
+  {
+    title: "Terraodore",
+    Description: "A Hospital Website with a booking system",
+    link: "https://kaloschildrenhospital.com/",
+    image: "/images/terradore.png",
   },
   {
     title: "Classore*",
